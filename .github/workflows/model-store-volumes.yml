@@ -49,7 +49,7 @@ env:
   STORE_TESTS: store
   # Part 1 (the store, #537) alone: the models tests of what it changes. Snapshot downloads on
   # volumes without links are part 2 (#550), whose tests this list then grows by.
-  SNAPSHOT_TESTS: store_fs:: download::tests::set_aside download::tests::resume download::tests::partial_without download::tests::completed_blob download::tests::recover_ download::tests::persist_integrity
+  SNAPSHOT_TESTS: "store_fs:: download::tests::set_aside download::tests::resume download::tests::partial_without download::tests::completed_blob download::tests::recover_ download::tests::persist_integrity"
   # On exFAT and FAT32 four existing tests check what the file system cannot store, not what this
   # change does: Unix permission bits (FAT keeps none; macOS reports 0700 for every file), and
   # fixtures that themselves create hard links or symlinks (refused there: ERROR_INVALID_FUNCTION
