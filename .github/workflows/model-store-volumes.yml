@@ -23,6 +23,9 @@ name: Model store volumes
 
 on:
   workflow_dispatch:
+  # CI-only branches of the fork, which no pull request runs.
+  push:
+    branches: [ci/**]
   pull_request:
     paths:
       - inference/seismic/io/src/store.rs
