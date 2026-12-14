@@ -23,6 +23,8 @@ name: Model store volumes
 
 on:
   workflow_dispatch:
+  push:
+    branches: [ci/**]
   pull_request:
     paths:
       - inference/seismic/io/src/store.rs
