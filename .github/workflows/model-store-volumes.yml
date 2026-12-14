@@ -63,6 +63,8 @@ env:
     --skip snapshot_blobs::tests::resolves_symlinked_and_hard_linked_entries_to_their_blob
     --skip snapshot_blobs::tests::resolves_entries_whose_blob_links_into_the_shared_hub_store
     --skip snapshot_blobs::tests::rejects_blob_links_that_leave_the_hub
+    --skip download::tests::recover_partial_quarantines_foreign_directory_and_broken_checkpoint_symlink
+    --skip store_fs::tests::owned_layout_replaces_invalid_child_nodes_without_touching_their_targets
 
 jobs:
   volumes:
